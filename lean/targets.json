@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-003728-A937-PowerIndependentSetsAtAlephOneChromaticNumber",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "97db900e79f7d6da5e1234673965d6b2fe8d4d4a5e4001a29d127927b52aca69",
+      "source": {
+        "revision": "530191a3384533b2737bc030f302fa6f966efe04",
+        "path": "README.md",
+        "sha256": "0958a59140a2cefd030b7a7fcfc9f96a3607be9a2023e42fe0e05fc1c27752a8",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed page 176 (PDF page 12), item 7, second paragraph. The final two sentences pose the power bound as a fallback and state its existential form.",
+        "prior_credit": "Erdős gave the power bound as a fallback after the linear question and then stated it as an existence question. Feng and coauthors obtained the bound from Lambie-Hanson’s theorem on finite-subgraph chromatic numbers."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is there a graph $G$ with $\\chi(G)=\\aleph_1$ such that for every $\\varepsilon>0$ there is a positive integer $N(\\varepsilon)$ for which every $n$-vertex subgraph of $G$ with $n\\ge N(\\varepsilon)$ contains an independent set of size strictly greater than $n^{1-\\varepsilon}$?",
+          "title": "Erdős’s power independence question with aleph-one chromatic number",
+          "value": "This target records the independently decidable existence question that Erdős gave as a fallback to the linear bound."
+        },
+        "zh": {
+          "statement": "是否存在一个色数为 $\\aleph_1$ 的图 $G$，使得对每个 $\\varepsilon>0$ 都存在正整数 $N(\\varepsilon)$，只要 $n\\ge N(\\varepsilon)$，$G$ 的每个有 $n$ 个顶点的子图就含有大小严格大于 $n^{1-\\varepsilon}$ 的独立集？",
+          "title": "Erdős 对第一不可数色数图所提的幂次独立集问题",
+          "value": "这条命题固定 Erdős 在线性下界之后提出的备选存在性问句，可以单独判断真伪。"
+        }
+      }
+    }
+  }
 }
